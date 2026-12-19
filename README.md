@@ -1,159 +1,26 @@
-<h1 align="center">Hi 👋! My name is MuhamadAfghan</h1>
+<!-- Profile README for github.com/MuhamadAfghan. Every image in assets/ is an SVG with its text drawn as outlines, in a dark and a light version, so it looks the same in every browser. -->
 
-###
+<p><a href="https://site.agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Afgan Alzena, software engineer: from bare metal to the last pixel. Sysadmin at Toyota Motor Manufacturing Indonesia, technical solution engineer at Lumicore, software engineer at Algebra."></picture></a></p>
 
-<h3 align="center">A Backend Web Developer from Indonesian</h3>
-  
-### 
- 
-<p align="left">As a passionate student in the world of web development, I discovered a strong interest in backend development with a focus on the Laravel framework. I understand that rigor and tenacity are the keys to building efficient and reliable solutions. With a developed programming background, I have the ability to quickly analyze and identify weaknesses in a system.<br><br>I believe that collaboration and problem solving are at the heart of every project, and I am ready to engage in an environment that supports my personal and professional growth. With high dedication and enthusiasm, I am ready to explore further and deepen my abilities in the world of web development.</p>
+<p><a href="https://site.agann.my.id/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work-light.svg" width="100%" alt="01 — Selected work"></picture></a></p>
 
-###
+<p><a href="https://site.agann.my.id/projects/tmmin-company-profile-newsroom-revamp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-toyota-dark.svg"><img src="assets/card-toyota-light.svg" width="50%" alt="Toyota Web Platform: Two bilingual Toyota sites on one headless platform. I run the infrastructure: isolated Docker stacks and releases that roll back on their own."></picture></a><!--
+--><a href="https://kocek.agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kocek-dark.svg"><img src="assets/card-kocek-light.svg" width="50%" alt="kocek: A money tracker for Gen Z, designed end to end: 100+ screens, a design system, a Flutter app and Koko, an AI money buddy."></picture></a></p>
 
-<h3 align="center"></h3>
+<p><a href="https://office.agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-office-dark.svg"><img src="assets/card-office-light.svg" width="50%" alt="Command Center: A walkable 3D office where servers are racks and AI agents work at their desks, with live status, team chat and a Telegram Mini App."></picture></a><!--
+--><a href="https://site.agann.my.id/projects/ai-powered-cctv-surveillance-violation-management-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vision-dark.svg"><img src="assets/card-vision-light.svg" width="50%" alt="AI CCTV Platform: Real-time PPE, crowd and red-zone detection on live CCTV: YOLO models behind a gRPC contract, jobs queued on Redis, results streamed to the browser."></picture></a></p>
 
-###
+<p><a href="https://site.agann.my.id/projects/idspeaker-lms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lms-dark.svg"><img src="assets/card-lms-light.svg" width="50%" alt="IDSpeaker LMS: A Moodle platform restored, rebranded end to end and served from an on-prem server through Cloudflare Tunnel, with zero open ports."></picture></a><!--
+--><a href="https://site.agann.my.id/projects/hris-gps-attendance-payroll-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hris-dark.svg"><img src="assets/card-hris-light.svg" width="50%" alt="HRIS &amp; Payroll: GPS-geofenced attendance with selfies, approval flows, and a sandboxed formula engine that turns salary rules into payslips."></picture></a></p>
 
-<h2 align="left">Frontend Langguage Programming</h2>
+<p><a href="https://github.com/MuhamadAfghan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" width="100%" alt="02 — The stack"></picture></a></p>
 
-###
+<p><a href="https://github.com/MuhamadAfghan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="The stack, from bare metal to the last pixel: Interface: Next.js · React · Vue · Flutter · Three.js; Intelligence: YOLO · PyTorch · local LLMs · speech-to-text · n8n; Services: Go · Node.js · Laravel · FastAPI · gRPC · BullMQ; Data: PostgreSQL · MySQL · MongoDB · Redis · Supabase; Metal: Linux · Docker · nginx · Cloudflare Tunnel · Grafana"></picture></a></p>
 
-<div align="left">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30"
-        alt="javascript logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30"
-        alt="html5 logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30"
-        alt="css3 logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30"
-        alt="bootstrap logo" />
-    <img width="12" />
-    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30"
-        alt="jquery logo" />
-</div>
+<p><a href="https://agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contact-dark.svg"><img src="assets/h-contact-light.svg" width="100%" alt="03 — Say hello"></picture></a></p>
 
-###
+<p><a href="https://agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let&#x27;s build something that runs quietly. Open to select freelance projects and collaborations."></picture></a></p>
 
-<h3 align="left"></h3>
-
-###
-
-<h2 align="left">Backend Langguage Programming</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo"  />
-</div>
-
-###
-
-<h3 align="left"></h3>
-
-###
-
-<h2 align="left">Software and Tools</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="30" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cakephp/cakephp-original.svg" height="30" alt="cakephp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="30" alt="chrome logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=codepen" height="30" alt="codepen logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" height="30" alt="composer logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg" height="30" alt="filezilla logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" alt="nginx logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=wordpress" height="30" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="30" alt="google logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/heroku/heroku-original.svg" height="30" alt="heroku logo"  />
-</div>
-
-###
-
-<h3 align="left"></h3>
-
-###
-
-<h2 align="left">Social Media</h2>
-
-###
-
-<div align="left">
-  <a href="www.youtube.com/@MuhamadafghanAlzena" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://www.instagram.com/_afgnn29/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="linkedin.com/in/muhamadafghan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<h3 align="left"></h3>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MuhamadAfghan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=MuhamadAfghan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-</div>
-
-###
-
-<br clear="both">
-
-<div style="display:'flex';gap:10px;" align="center">
-  <img src="https://wakatime.com/share/@f36925d6-6079-4753-a976-189d34c091e5/f87595cd-d5ee-4333-9afa-e4dba55f424f.png" alt="Wakatime Weakly" width="49%" />
-  <img src="https://wakatime.com/share/@f36925d6-6079-4753-a976-189d34c091e5/46573d19-7f13-462a-9d39-45148d727012.png" alt="Wakatime Language" width="49%" />
-  
-</div>
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/MuhamadAfghan/count.svg?"  />
-</div>
-
-###
+<p align="center"><a href="https://site.agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-portfolio-dark.svg"><img src="assets/pill-portfolio-light.svg" height="44" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/muhamadafghan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-linkedin-dark.svg"><img src="assets/pill-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-links-dark.svg"><img src="assets/pill-links-light.svg" height="44" alt="All links"></picture></a></p>
