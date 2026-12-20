@@ -1,0 +1,49 @@
+# Rebuilds README.md and assets/ every 6 hours: the contribution stats from GitHub and the
+# newest projects from the portfolio CMS (api.agann.my.id). Commits only when something changed.
+name: Refresh README
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # 01:17, 07:17, 13:17 and 19:17 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_build/**", ".github/workflows/readme.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-readme
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the build's two libraries
+        run: pip install fonttools==4.60.1 pillow==12.0.0
+
+      - name: Build README.md and assets/
+        run: python _build/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          git add -A README.md assets
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh README: contributions and newest projects"
+          git push
