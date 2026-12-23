@@ -4,7 +4,7 @@
 
 <p><a href="https://site.agann.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="Tools that I have used: Go, MySQL, Wireshark, PostgreSQL, Laragon, Vercel, XAMPP, GitHub, SQLite, PHP, JavaScript, TypeScript, Next.js, React.js, Tailwind CSS, Bootstrap, GraphQL, WordPress, Laravel, Material UI, Vite, Prisma, Firebase, Artificial Intelligence, VS Code, MongoDB, Vue.js, Node.js, Redux, Webpack, Nginx, CSS, Socket.IO, Express, jQuery, Docker, Flutter, Python, Redis, Supabase."></picture></a></p>
 
-<p><a href="https://site.agann.my.id/dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="Contributions: 1749 in the last year, 2 this week, best day 49, about 5 a day."></picture></a></p>
+<p><a href="https://site.agann.my.id/dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="Contributions: 1750 in the last year, 3 this week, best day 49, about 5 a day."></picture></a></p>
 
 <p><a href="https://site.agann.my.id/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects: several projects that I have worked on, both private and open source."></picture></a></p>
 
